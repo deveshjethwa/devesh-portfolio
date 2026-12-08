@@ -3,15 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Devesh Jethwa — Freelance Laravel &amp; Full-Stack SaaS Developer specializing in scalable REST APIs, third-party integrations, MySQL optimization, and web apps." />
+  <meta name="description" content="Devesh Jethwa — Freelance Laravel &amp; Full-Stack SaaS Developer with ~3 years of experience building scalable APIs, InsurTech, Healthcare, and HRMS systems." />
   <title>Devesh Jethwa | Freelance Laravel &amp; SaaS Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Header / Navigation -->
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <!-- Header -->
   <header class="site-header" id="top">
     <div class="container nav-container">
       <a href="#top" class="brand">
@@ -21,7 +23,7 @@
 
       <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
         <a href="#services">Services</a>
-        <a href="#projects">Projects</a>
+        <a href="#projects">Case Studies</a>
         <a href="#experience">Experience</a>
         <a href="#process">Process</a>
         <a href="#contact" class="btn btn-sm btn-primary">Hire Me</a>
@@ -39,28 +41,30 @@
   </header>
 
   <main>
-    <!-- Hero Section -->
+    <!-- Hero -->
     <section class="hero section">
       <div class="container hero-grid">
         <div class="hero-content">
           <div class="availability-badge">
             <span class="status-dot"></span>
-            Available for Remote Freelance &amp; SaaS Projects
+            Available for Remote Freelance &amp; Contract SaaS Builds
           </div>
           <h1>
-            I build scalable <span class="gradient-text">Laravel SaaS apps, APIs</span> &amp; high-speed backends.
+            I engineer high-speed <span class="gradient-text">Laravel SaaS apps</span>, APIs &amp; scalable backends.
           </h1>
           <p class="hero-subtitle">
-            Hi, I'm <strong>Devesh Jethwa</strong> — a Laravel &amp; Full-Stack Developer with nearly <strong>3 years of production experience</strong> across InsurTech, Healthcare SaaS, HRMS, and E-Commerce systems.
+            Hi, I'm <strong>Devesh Jethwa</strong> — a Laravel &amp; Full-Stack Web Developer with nearly <strong>3 years of production experience</strong> across InsurTech, Healthcare SaaS, HRMS, and E-Commerce platforms.
           </p>
           <div class="hero-cta">
             <a href="#contact" class="btn btn-primary">Start a Project →</a>
-            <a href="#projects" class="btn btn-secondary">View Case Studies</a>
+            <a href="#projects" class="btn btn-secondary">Explore Case Studies</a>
+            <a href="https://github.com/deveshjethwa" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a>
           </div>
+
           <div class="hero-metrics">
             <div class="metric">
               <strong>~3 Years</strong>
-              <span>Laravel &amp; SaaS Experience</span>
+              <span>Production Laravel &amp; SaaS</span>
             </div>
             <div class="metric">
               <strong>Up to 30%</strong>
@@ -73,82 +77,110 @@
           </div>
         </div>
 
-        <!-- Quick Tech Card -->
-        <aside class="hero-card" aria-label="Developer overview">
+        <aside class="hero-card" aria-label="Developer profile JSON">
           <div class="card-header-dots">
             <span></span><span></span><span></span>
-            <span class="code-filename">devesh.json</span>
+            <span class="code-filename">devesh.config.json</span>
           </div>
           <pre class="code-preview"><code>{
-  "name": "Devesh Jethwa",
-  "role": "Laravel & SaaS Developer",
+  "developer": "Devesh Jethwa",
+  "specialty": "Laravel SaaS &amp; REST APIs",
   "location": "Mumbai, India (Remote Worldwide)",
-  "backend": ["PHP", "Laravel 8-12", "MVC / OOP"],
-  "frontend": ["Tailwind", "JavaScript", "jQuery", "AJAX", "React"],
-  "database": ["MySQL", "PostgreSQL", "Indexing & Profiling"],
-  "specialties": [
-    "Multi-Insurer & Payment APIs",
-    "Queues, Schedulers & Caching",
-    "PDF Automation & CI/CD"
+  "coreStack": [
+    "PHP", "Laravel (8/9/10/11/12)",
+    "MySQL (Indexing &amp; Profiling)",
+    "REST APIs", "JWT / Sanctum",
+    "Tailwind", "JavaScript / AJAX", "React"
+  ],
+  "automation": [
+    "Queues, Jobs &amp; Schedulers",
+    "Multi-Insurer &amp; Payment APIs",
+    "PDF Policy Automation",
+    "GitHub Actions CI/CD"
   ]
 }</code></pre>
         </aside>
       </div>
     </section>
 
-    <!-- Services Section -->
+    <!-- Tech Stack Strip -->
+    <section class="stack-strip" aria-label="Core technologies">
+      <div class="container stack-inner">
+        <span class="stack-label">Core Stack</span>
+        <div class="stack-badges">
+          <span>PHP 8+</span>
+          <span>Laravel 8–12</span>
+          <span>MySQL</span>
+          <span>PostgreSQL</span>
+          <span>REST APIs</span>
+          <span>Queues &amp; Jobs</span>
+          <span>Payment Gateways</span>
+          <span>PDF Automation</span>
+          <span>Tailwind CSS</span>
+          <span>JavaScript / jQuery</span>
+          <span>React.js</span>
+          <span>GitHub Actions CI/CD</span>
+          <span>PHPUnit / TDD</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
     <section class="section section-alt" id="services">
       <div class="container">
         <div class="section-heading">
           <span class="eyebrow">Services</span>
-          <h2>How I Help Startups &amp; Businesses</h2>
-          <p>Clean, modular, and battle-tested backend &amp; full-stack engineering for production apps.</p>
+          <h2>How I Help Founders &amp; Product Teams</h2>
+          <p>Clean, modular backend engineering and full-stack delivery built for real production traffic.</p>
         </div>
 
         <div class="cards-grid">
-          <article class="card">
+          <article class="card service-card">
             <div class="card-icon">⚙️</div>
-            <h3>Laravel SaaS Apps &amp; MVPs</h3>
-            <p>End-to-end SaaS platforms, admin dashboards, RBAC permissions, multi-module workflows, and booking/subscription systems.</p>
+            <h3>Laravel SaaS &amp; MVP Builds</h3>
+            <p>End-to-end SaaS applications, admin dashboards, RBAC permissions, scheduling workflows, and subscription systems.</p>
             <ul class="feature-list">
-              <li>Laravel 8–12 modular architecture</li>
-              <li>Queues, Jobs, Schedulers &amp; Caching</li>
-              <li>Automated PDF &amp; report generation</li>
+              <li>Modular Laravel 8–12 MVC architecture</li>
+              <li>Queues, background jobs &amp; schedulers</li>
+              <li>Automated PDF invoices &amp; reports</li>
             </ul>
+            <a href="#contact" class="service-cta" data-service="Laravel SaaS / MVP Development">Request Quote →</a>
           </article>
 
-          <article class="card">
+          <article class="card service-card">
             <div class="card-icon">🔌</div>
             <h3>REST APIs &amp; Third-Party Integrations</h3>
-            <p>Secure, rate-limited APIs and complex third-party integrations (Payments, Insurance, KYC, CRMs) with resilient error pipelines.</p>
+            <p>Secure, rate-limited APIs and multi-provider integrations (Insurance, KYC, Payment Gateways) with fault-tolerant error pipelines.</p>
             <ul class="feature-list">
               <li>JWT / Sanctum auth &amp; API security</li>
-              <li>Payment gateways &amp; webhook handling</li>
-              <li>Clean Postman docs &amp; React/frontend sync</li>
+              <li>Stripe, Razorpay &amp; webhook automation</li>
+              <li>Postman documentation &amp; React sync</li>
             </ul>
+            <a href="#contact" class="service-cta" data-service="REST API / Third-Party Integration">Discuss Integration →</a>
           </article>
 
-          <article class="card">
+          <article class="card service-card">
             <div class="card-icon">⚡</div>
             <h3>MySQL Optimization &amp; Bug Fixing</h3>
-            <p>Slow queries, broken production flows, or messy legacy PHP/Laravel code? I profile, optimize, and stabilize your app fast.</p>
+            <p>Slow queries, N+1 bottlenecks, or urgent production bugs? I profile, index, cache, and stabilize your backend fast.</p>
             <ul class="feature-list">
-              <li>Indexing, query profiling &amp; caching</li>
+              <li>Query profiling, indexing &amp; caching</li>
               <li>GitHub Actions CI/CD automation</li>
-              <li>Unit testing (TDD) &amp; UI responsiveness fixes</li>
+              <li>Unit testing (TDD) &amp; UI fixes</li>
             </ul>
+            <a href="#contact" class="service-cta" data-service="MySQL Optimization &amp; Bug Fixing">Fix My Bottleneck →</a>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Projects Section -->
+    <!-- Projects / Case Studies -->
     <section class="section" id="projects">
       <div class="container">
         <div class="section-heading">
-          <span class="eyebrow">Portfolio &amp; Case Studies</span>
-          <h2>Production Systems I've Built</h2>
-          <p>Real-world platforms engineered across Healthcare, InsurTech, HRMS, and E-Commerce.</p>
+          <span class="eyebrow">Case Studies</span>
+          <h2>Production Systems I've Engineered</h2>
+          <p>Click any project to inspect the architecture, technical challenges, and measurable impact.</p>
         </div>
 
         <div class="filter-bar" role="tablist" aria-label="Filter projects">
@@ -159,112 +191,100 @@
         </div>
 
         <div class="projects-grid" id="projectsGrid">
-          <article class="project-card" data-category="saas">
+          <article class="project-card" data-category="saas" data-project-id="medibhai">
             <div class="project-banner banner-1">
               <span class="project-tag">Healthcare SaaS</span>
             </div>
             <div class="project-body">
-              <h3>Medibhai — Healthcare SaaS Platform</h3>
-              <p>Built patient workflows, appointment scheduling APIs, and operational dashboards with optimized MySQL queries for faster clinical operations.</p>
+              <h3>Medibhai — Healthcare SaaS</h3>
+              <p>Patient workflows, appointment scheduling APIs, and operational dashboards backed by tuned MySQL queries.</p>
               <div class="tech-pills">
-                <span>Laravel</span><span>MySQL</span><span>REST APIs</span><span>Query Optimization</span>
+                <span>Laravel</span><span>MySQL</span><span>REST APIs</span><span>Indexing</span>
               </div>
-              <div class="project-links">
-                <a href="#contact">Request Architecture Walkthrough →</a>
-              </div>
+              <button class="btn btn-sm btn-secondary view-case-btn" type="button" data-project-id="medibhai">View Architecture →</button>
             </div>
           </article>
 
-          <article class="project-card" data-category="apis">
+          <article class="project-card" data-category="apis" data-project-id="insurer">
             <div class="project-banner banner-2">
               <span class="project-tag">InsurTech Engine</span>
             </div>
             <div class="project-body">
               <h3>Premium Insurer &amp; Vehicle Calculator</h3>
-              <p>Integrated Tata, GoDigit &amp; Future Generali APIs with error pipelines, automated PDF policy generation, and a real-time multi-insurer vehicle premium &amp; tax/IDV calculator (cars, bikes, EVs).</p>
+              <p>Multi-insurer APIs (Tata, GoDigit, Future Generali), automated PDF policies, and a real-time vehicle premium &amp; tax/IDV calculator.</p>
               <div class="tech-pills">
-                <span>Laravel</span><span>Insurer APIs</span><span>PDF Automation</span><span>AJAX / jQuery</span>
+                <span>Laravel</span><span>Insurer APIs</span><span>PDF Automation</span><span>AJAX</span>
               </div>
-              <div class="project-links">
-                <a href="#contact">Discuss Similar Integration →</a>
-              </div>
+              <button class="btn btn-sm btn-secondary view-case-btn" type="button" data-project-id="insurer">View Architecture →</button>
             </div>
           </article>
 
-          <article class="project-card" data-category="saas">
+          <article class="project-card" data-category="saas" data-project-id="hrms">
             <div class="project-banner banner-3">
               <span class="project-tag">Enterprise SaaS</span>
             </div>
             <div class="project-body">
               <h3>HRMS SaaS — Payroll &amp; Attendance</h3>
-              <p>Engineered employee management, payroll processing, attendance tracking, role-based access control (RBAC), and automated background schedulers.</p>
+              <p>Complete employee lifecycle, payroll engine, attendance tracking, granular RBAC permissions, and scheduled jobs.</p>
               <div class="tech-pills">
-                <span>Laravel</span><span>RBAC</span><span>Queues &amp; Jobs</span><span>Schedulers</span>
+                <span>Laravel</span><span>RBAC</span><span>Queues</span><span>Schedulers</span>
               </div>
-              <div class="project-links">
-                <a href="#contact">Discuss Custom SaaS →</a>
-              </div>
+              <button class="btn btn-sm btn-secondary view-case-btn" type="button" data-project-id="hrms">View Architecture →</button>
             </div>
           </article>
 
-          <article class="project-card" data-category="apis">
+          <article class="project-card" data-category="apis" data-project-id="riv">
             <div class="project-banner banner-4">
               <span class="project-tag">Broker &amp; Travel APIs</span>
             </div>
             <div class="project-body">
               <h3>RIV Platform &amp; Travel Insure</h3>
-              <p>Developed scalable React + Laravel backend for broker/dealer management, plus multi-insurer Travel Insurance APIs, automated KYC flows, and payment logic.</p>
+              <p>React + Laravel backend for broker/dealer management alongside multi-insurer Travel Insurance APIs, KYC automation, and payments.</p>
               <div class="tech-pills">
                 <span>Laravel</span><span>React.js</span><span>KYC Flows</span><span>Payments</span>
               </div>
-              <div class="project-links">
-                <a href="#contact">Request Case Study →</a>
-              </div>
+              <button class="btn btn-sm btn-secondary view-case-btn" type="button" data-project-id="riv">View Architecture →</button>
             </div>
           </article>
 
-          <article class="project-card" data-category="web">
+          <article class="project-card" data-category="web" data-project-id="booking">
             <div class="project-banner banner-5">
               <span class="project-tag">Booking &amp; Subscriptions</span>
             </div>
             <div class="project-body">
-              <h3>Tattoo Studio &amp; Fit Yoga Platforms</h3>
-              <p>Built full appointment booking + admin management system for Tattoo Studio and a subscription-based yoga learning platform with SaaS-style admin controls.</p>
+              <h3>Tattoo Studio &amp; Fit Yoga</h3>
+              <p>Full appointment booking + admin management system for Tattoo Studio and a subscription-based yoga learning SaaS.</p>
               <div class="tech-pills">
-                <span>Laravel</span><span>Scheduling</span><span>Subscriptions</span><span>Bootstrap / Tailwind</span>
+                <span>Laravel</span><span>Scheduling</span><span>Subscriptions</span><span>Tailwind</span>
               </div>
-              <div class="project-links">
-                <a href="#contact">Build a Booking App →</a>
-              </div>
+              <button class="btn btn-sm btn-secondary view-case-btn" type="button" data-project-id="booking">View Architecture →</button>
             </div>
           </article>
 
-          <article class="project-card" data-category="web">
+          <article class="project-card" data-category="web" data-project-id="ecommerce">
             <div class="project-banner banner-6">
               <span class="project-tag">E-Commerce &amp; Social</span>
             </div>
             <div class="project-body">
               <h3>Ecartmate &amp; Jatshadi</h3>
-              <p>Developed a full-featured e-commerce system (Ecartmate) and social interaction platform (Jatshadi) with secure authentication and modular backend architecture.</p>
+              <p>Full-featured e-commerce platform and social interaction web app built with modular MVC architecture and secure authentication.</p>
               <div class="tech-pills">
-                <span>PHP / Laravel</span><span>Auth</span><span>MySQL</span><span>Modular MVC</span>
+                <span>PHP / Laravel</span><span>Auth</span><span>MySQL</span><span>MVC</span>
               </div>
-              <div class="project-links">
-                <a href="#contact">Launch Your Store →</a>
-              </div>
+              <button class="btn btn-sm btn-secondary view-case-btn" type="button" data-project-id="ecommerce">View Architecture →</button>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Experience & Recognition Section -->
+    <!-- Experience & Education -->
     <section class="section section-alt" id="experience">
       <div class="container">
         <div class="section-heading">
           <span class="eyebrow">Track Record</span>
-          <h2>Experience &amp; Impact</h2>
-          <p>Proven delivery in fast-paced Agile product teams.</p>
+          <h2>Experience, Awards &amp; Credentials</h2>
+          <p>Proven execution in fast-moving Agile engineering teams.</p>
         </div>
 
         <div class="experience-grid">
@@ -279,8 +299,8 @@
             <ul class="feature-list">
               <li>Improved API response times by up to <strong>30%</strong> via MySQL indexing, query profiling, and caching.</li>
               <li>Integrated Tata, GoDigit &amp; Future Generali APIs with fault-tolerant error-handling pipelines.</li>
-              <li>Automated CI/CD build and release pipelines using GitHub Actions.</li>
-              <li>Awarded the <strong>2025 Shining Star Award</strong> for delivery excellence.</li>
+              <li>Automated build and release workflows using CI/CD pipelines (GitHub Actions).</li>
+              <li>Honored with the <strong>2025 Shining Star Award</strong> for delivery excellence.</li>
             </ul>
           </article>
 
@@ -293,56 +313,56 @@
               <span class="exp-date">Mar 2023 – Feb 2024 · Surat</span>
             </div>
             <ul class="feature-list">
-              <li>Built SaaS-style admin panels, booking &amp; scheduling workflows, and subscription logic.</li>
-              <li>Developed e-commerce and social platforms with secure auth and modular MVC design.</li>
-              <li>Collaborated on UI responsiveness, debugging, and backend API scalability.</li>
+              <li>Engineered SaaS admin panels, appointment scheduling, and subscription billing logic.</li>
+              <li>Built e-commerce and social web applications with secure authentication and modular MVC.</li>
+              <li><strong>Education &amp; Certs:</strong> B.E. (Parul University, 2023) · Udemy PHP Laravel Hotel Booking System.</li>
             </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Process Section -->
+    <!-- Process -->
     <section class="section" id="process">
       <div class="container">
         <div class="section-heading">
-          <span class="eyebrow">How We Work</span>
+          <span class="eyebrow">Workflow</span>
           <h2>Simple 4-Step Delivery Process</h2>
-          <p>Transparent milestones, clean Git workflow, and regular staging updates.</p>
+          <p>Predictable sprints, clean Git history, and staging demos every 2–3 days.</p>
         </div>
 
         <div class="process-grid">
           <div class="process-step">
             <span class="step-num">01</span>
-            <h3>Discovery &amp; Architecture</h3>
-            <p>We align on your business goals, database schema, API endpoints, timeline, and fixed/hourly budget.</p>
+            <h3>Discovery &amp; Scope</h3>
+            <p>Align on goals, database schema, third-party APIs, timeline, and fixed or hourly pricing.</p>
           </div>
           <div class="process-step">
             <span class="step-num">02</span>
-            <h3>Milestone Plan</h3>
-            <p>Clear sprint deliverables so you know exactly what gets built and tested each week.</p>
+            <h3>Architecture Plan</h3>
+            <p>Clear milestone breakdown before code starts so there are zero surprises mid-project.</p>
           </div>
           <div class="process-step">
             <span class="step-num">03</span>
-            <h3>Build &amp; Staging Demos</h3>
-            <p>Modular Laravel code, automated tests, and staging links every 2–3 days for early feedback.</p>
+            <h3>Build &amp; Staging</h3>
+            <p>Clean Laravel code, Postman/unit tests, and regular live staging links for feedback.</p>
           </div>
           <div class="process-step">
             <span class="step-num">04</span>
-            <h3>CI/CD Deploy &amp; Support</h3>
-            <p>Smooth server/CI-CD deployment, documentation handover, and 14 days of free post-launch support.</p>
+            <h3>Deploy &amp; Support</h3>
+            <p>CI/CD deployment, clean documentation handover, and 14 days of free post-launch support.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact Section -->
+    <!-- Contact -->
     <section class="section section-alt" id="contact">
       <div class="container contact-grid">
         <div class="contact-info">
-          <span class="eyebrow">Let's Work Together</span>
-          <h2>Need a Reliable Laravel / SaaS Developer?</h2>
-          <p>Whether you're launching a new MVP, integrating complex APIs, or speeding up a slow MySQL/Laravel app — send a message and I'll reply within 24 hours.</p>
+          <span class="eyebrow">Get In Touch</span>
+          <h2>Let's Build or Scale Your App</h2>
+          <p>Looking for a dependable Laravel developer for your SaaS MVP, API integration, or MySQL performance fix? Message me directly — I respond within 24 hours.</p>
 
           <div class="contact-methods">
             <div class="contact-box">
@@ -356,14 +376,13 @@
               <span class="label">Phone / WhatsApp</span>
               <div class="copy-row">
                 <strong>+91-9702300891</strong>
-                <a class="btn btn-sm btn-secondary" href="https://wa.me/919702300891" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                <a class="btn btn-sm btn-secondary" href="https://wa.me/919702300891" target="_blank" rel="noopener noreferrer">Chat on WhatsApp ↗</a>
               </div>
             </div>
             <div class="social-links">
               <a href="https://www.linkedin.com/in/deveshjethwa" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
               <a href="https://github.com/deveshjethwa" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-              <a href="https://www.upwork.com/" target="_blank" rel="noopener noreferrer">Upwork ↗</a>
-              <a href="https://www.fiverr.com/" target="_blank" rel="noopener noreferrer">Fiverr ↗</a>
+              <a href="mailto:deveshjethwa17@gmail.com">Direct Email ↗</a>
             </div>
           </div>
         </div>
@@ -378,18 +397,18 @@
             <input type="email" id="clientEmail" name="email" placeholder="you@company.com" required />
           </div>
           <div class="form-group">
-            <label for="projectType">What Do You Need?</label>
+            <label for="projectType">Service Needed</label>
             <select id="projectType" name="projectType">
               <option value="Laravel SaaS / MVP Development">Laravel SaaS / MVP Development</option>
               <option value="REST API / Third-Party Integration">REST API / Third-Party Integration</option>
-              <option value="MySQL Optimization & Bug Fixing">MySQL Optimization &amp; Bug Fixing</option>
+              <option value="MySQL Optimization &amp; Bug Fixing">MySQL Optimization &amp; Bug Fixing</option>
               <option value="Booking / E-Commerce Website">Booking / E-Commerce Website</option>
               <option value="Dedicated Monthly / Hourly Retainer">Dedicated Monthly / Hourly Retainer</option>
             </select>
           </div>
           <div class="form-group">
             <label for="projectDetails">Project Details</label>
-            <textarea id="projectDetails" name="details" rows="4" placeholder="Tell me briefly about your app, tech stack, timeline, and budget..." required></textarea>
+            <textarea id="projectDetails" name="details" rows="4" placeholder="Share your app idea, current bottlenecks, timeline, and budget..." required></textarea>
           </div>
           <button type="submit" class="btn btn-primary btn-full">Send Inquiry</button>
           <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
@@ -404,6 +423,27 @@
       <a href="#top">Back to top ↑</a>
     </div>
   </footer>
+
+  <!-- Case Study Modal -->
+  <div class="modal-backdrop" id="caseModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close modal">✕</button>
+      <span class="eyebrow" id="modalTag">Case Study</span>
+      <h2 id="modalTitle">Project Title</h2>
+      <p class="modal-summary" id="modalSummary"></p>
+      <div class="modal-section">
+        <h3>Key Engineering Highlights</h3>
+        <ul class="feature-list" id="modalHighlights"></ul>
+      </div>
+      <div class="modal-section">
+        <h3>Stack Used</h3>
+        <div class="tech-pills" id="modalStack"></div>
+      </div>
+      <div class="modal-actions">
+        <a href="#contact" class="btn btn-primary" id="modalContactBtn">Build Something Similar →</a>
+      </div>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
