@@ -326,8 +326,10 @@ a {
   padding: 20px;
   overflow-x: auto;
   font-family: "JetBrains Mono", monospace;
-  font-size: 0.83rem;
+  font-size: 0.82rem;
   line-height: 1.62;
+  white-space: pre-wrap;
+  word-break: break-word;
 }
 
 /* Stack Strip */
