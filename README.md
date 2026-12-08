@@ -3,7 +3,7 @@
 A clean, fast, zero-dependency portfolio website customized from your resume.
 
 ## What's Already Filled In
-- Name, email (`deveshjethwa17@gmail.com`), WhatsApp/phone (`+91-9702300891`), and LinkedIn (`linkedin.com/in/deveshjethwa`)
+- Name, email (`deveshjethwa17@gmail.com`), WhatsApp/phone (`+91-9702300891`), and LinkedIn (`linkedin.com/in/devesh-jethwa-3187a2227`)
 - Core Laravel / SaaS / API / MySQL stack
 - 6 real-world case studies (Medibhai, Premium Insurer & Vehicle Calculator, HRMS SaaS, RIV Platform & Travel Insure, Tattoo Studio & Fit Yoga, Ecartmate & Jatshadi)
 - Experience & 2025 Shining Star Award section
